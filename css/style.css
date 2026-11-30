@@ -574,8 +574,8 @@ body {
 }
 
 .stat-card {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: max-content max-content;
   align-items: baseline;
   column-gap: 0.15rem;
 }
@@ -596,7 +596,7 @@ body {
 }
 
 .stat-label {
-  flex: 0 0 100%;
+  grid-column: 1 / -1;
   font-size: 0.85rem;
   color: var(--text-dim);
   font-weight: 500;
