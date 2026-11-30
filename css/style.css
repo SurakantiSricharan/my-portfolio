@@ -577,7 +577,7 @@ body {
   display: grid;
   grid-template-columns: max-content max-content;
   align-items: baseline;
-  column-gap: 0.15rem;
+  column-gap: 0.05rem;
 }
 
 .stat-number {
