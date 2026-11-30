@@ -178,14 +178,16 @@ document.addEventListener('DOMContentLoaded', () => {
 
   if (mobileToggle && mobileMenu) {
     mobileToggle.addEventListener('click', () => {
-      mobileToggle.classList.toggle('active');
-      mobileMenu.classList.toggle('open');
+      const isOpen = mobileMenu.classList.toggle('open');
+      mobileToggle.classList.toggle('active', isOpen);
+      mobileToggle.setAttribute('aria-expanded', String(isOpen));
     });
 
     mobileLinks.forEach((link) => {
       link.addEventListener('click', () => {
         mobileToggle.classList.remove('active');
         mobileMenu.classList.remove('open');
+        mobileToggle.setAttribute('aria-expanded', 'false');
       });
     });
   }

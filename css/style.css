@@ -2492,3 +2492,160 @@ body {
     font-size: 1.95rem;
   }
 }
+
+/* 16. FINAL POLISH: BRAND, SPACING, ACCESSIBILITY & RESPONSIVE BALANCE */
+.brand-logo,
+.footer-brand {
+  font-family: var(--font-sans);
+  letter-spacing: -0.045em;
+}
+
+.brand-logo {
+  gap: 0.3rem;
+  white-space: nowrap;
+  font-size: 1.18rem;
+}
+
+.logo-name {
+  margin: 0;
+}
+
+.footer-brand {
+  font-size: 1.25rem;
+}
+
+.hero-cta-group {
+  gap: 0.85rem;
+  margin-bottom: 2.75rem;
+}
+
+.hero-cta-group .btn {
+  min-height: 48px;
+}
+
+.project-card:nth-child(3):last-child {
+  grid-column: 1 / -1;
+  width: calc(50% - 1.125rem);
+  justify-self: center;
+}
+
+:where(a, button, input, textarea, select, [tabindex]):focus-visible {
+  outline: 3px solid var(--accent-cyan);
+  outline-offset: 4px;
+}
+
+@media (max-width: 1024px) and (min-width: 769px) {
+  .nav-links,
+  .nav-actions .btn {
+    display: none;
+  }
+
+  .nav-actions > .icon-btn {
+    display: none;
+  }
+
+  .mobile-toggle {
+    display: flex;
+  }
+
+  .skills-grid,
+  .projects-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .project-card:nth-child(3):last-child {
+    width: calc(100% - 1rem);
+  }
+
+  .footer-content {
+    grid-template-columns: 1.4fr 0.8fr 1fr;
+    text-align: left;
+    gap: 1.5rem;
+  }
+
+  .footer-right {
+    align-items: flex-end;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav-actions > .icon-btn {
+    display: none;
+  }
+
+  .nav-content {
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+  }
+
+  .mobile-toggle {
+    width: 26px;
+    height: 20px;
+  }
+
+  .mobile-socials {
+    flex-wrap: wrap;
+  }
+
+  .hero-section {
+    min-height: auto;
+    padding-top: 7.5rem;
+  }
+
+  .hero-title {
+    font-size: clamp(2.1rem, 8vw, 2.7rem);
+  }
+
+  .hero-cta-group {
+    gap: 0.75rem;
+    margin-bottom: 2rem;
+  }
+
+  .hero-stats {
+    gap: 0.8rem;
+  }
+
+  .stat-number {
+    font-size: 1.8rem;
+  }
+
+  .stat-label {
+    font-size: 0.75rem;
+  }
+
+  .project-card:nth-child(3):last-child {
+    width: 100%;
+  }
+}
+
+@media (max-width: 420px) {
+  .brand-logo {
+    font-size: 1.02rem;
+  }
+
+  .hero-cta-group {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .hero-cta-group .btn {
+    width: 100%;
+  }
+
+  .hero-stats {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    text-align: left;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
