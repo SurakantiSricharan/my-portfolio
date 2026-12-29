@@ -891,7 +891,7 @@ document.addEventListener('DOMContentLoaded', () => {
         formStatus.innerHTML = `<strong>Thank you, ${name}!</strong> Your message has been prepared. Opening your default mail client...`;
 
         // Direct mailto fallback
-        const mailtoUrl = `mailto:surakantisricharan8@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(`Hi Sricharan,\n\n${message}\n\nFrom: ${name} (${email})`)}`;
+        const mailtoUrl = `mailto:sricharansurakanti19@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(`Hi Sricharan,\n\n${message}\n\nFrom: ${name} (${email})`)}`;
         window.open(mailtoUrl, '_blank');
 
         contactForm.reset();

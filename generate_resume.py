@@ -153,7 +153,7 @@ def build_pdf(filename="Sricharan_Surakanti_Resume.pdf"):
     contact_line = (
         "Hyderabad, Telangana, India &nbsp;&bull;&nbsp; "
         "+91 7032511447 &nbsp;&bull;&nbsp; "
-        '<a href="mailto:surakantisricharan8@gmail.com" color="#0a66c2"><u>surakantisricharan8@gmail.com</u></a> &nbsp;&bull;&nbsp; '
+        '<a href="mailto:sricharansurakanti19@gmail.com" color="#0a66c2"><u>sricharansurakanti19@gmail.com</u></a> &nbsp;&bull;&nbsp; '
         '<a href="https://surakantisricharan.github.io/my-portfolio/" color="#0a66c2"><u>Portfolio</u></a> &nbsp;&bull;&nbsp; '
         '<a href="https://github.com/SurakantiSricharan" color="#0a66c2"><u>GitHub</u></a> &nbsp;&bull;&nbsp; '
         '<a href="https://linkedin.com/in/sricharan-surakanti-235809393" color="#0a66c2"><u>LinkedIn</u></a>'
@@ -428,7 +428,7 @@ def build_docx(filename="Sricharan_Surakanti_Resume.docx"):
     p_c.paragraph_format.space_after = Pt(4)
     r1 = p_c.add_run("Hyderabad, Telangana, India  •  +91 7032511447  •  ")
     set_run_font(r1, "Calibri", 8.5, color_rgb=(55, 65, 81))
-    add_hyperlink(p_c, "mailto:surakantisricharan8@gmail.com", "surakantisricharan8@gmail.com")
+    add_hyperlink(p_c, "mailto:sricharansurakanti19@gmail.com", "sricharansurakanti19@gmail.com")
     r_sep0 = p_c.add_run("  •  ")
     set_run_font(r_sep0, "Calibri", 8.5, color_rgb=(55, 65, 81))
     add_hyperlink(p_c, "https://surakantisricharan.github.io/my-portfolio/", "Portfolio")
